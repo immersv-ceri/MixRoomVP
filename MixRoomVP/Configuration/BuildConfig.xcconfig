@@ -1,0 +1,40 @@
+// BuildConfig.xcconfig
+// MixRoomVP – shared Xcode build configuration
+//
+// Targets: visionOS 2.0+ | Vision Pro (N301) + Vision Pro 2 (N107)
+// Distribution: TestFlight (3 devices)
+
+// ─── Identity ───────────────────────────────────────────────
+PRODUCT_NAME = MixRoomVP
+PRODUCT_BUNDLE_IDENTIFIER = club.themixroom.MixRoomVP
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
+
+// ─── Deployment ─────────────────────────────────────────────
+// Latest visionOS only — both hardware generations.
+SUPPORTED_PLATFORMS = xros
+XROS_DEPLOYMENT_TARGET = 2.0
+TARGETED_DEVICE_FAMILY = 7
+
+// ─── Swift ──────────────────────────────────────────────────
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete
+
+// ─── Signing (auto-managed for TestFlight) ──────────────────
+CODE_SIGN_STYLE = Automatic
+DEVELOPMENT_TEAM = $(DEVELOPMENT_TEAM)
+CODE_SIGN_IDENTITY = Apple Development
+PROVISIONING_PROFILE_SPECIFIER =
+
+// ─── Capabilities ───────────────────────────────────────────
+// Entitlements file declaring immersive-space, spatial-video, network, file access.
+CODE_SIGN_ENTITLEMENTS = MixRoomVP/App/MixRoomVP.entitlements
+
+// ─── Asset compilation ──────────────────────────────────────
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+INFOPLIST_FILE = MixRoomVP/App/Info.plist
+
+// ─── Optimisation ───────────────────────────────────────────
+// Release builds strip debug symbols for smaller TestFlight uploads.
+SWIFT_OPTIMIZATION_LEVEL[config=Release] = -O
+STRIP_INSTALLED_PRODUCT[config=Release] = YES

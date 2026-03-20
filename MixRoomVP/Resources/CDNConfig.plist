@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Cloudflare CDN base URL for MV-HEVC HLS streams -->
+    <key>BaseURL</key>
+    <string>https://stream.themixroom.club</string>
+
+    <!-- Set to true if your Cloudflare worker vends signed URLs -->
+    <key>SignedTokens</key>
+    <false/>
+
+    <!-- Optional: endpoint that returns short-lived playback tokens -->
+    <!-- <key>TokenEndpoint</key> -->
+    <!-- <string>https://api.themixroom.club/token</string> -->
+</dict>
+</plist>

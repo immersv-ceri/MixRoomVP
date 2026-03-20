@@ -1,0 +1,34 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+/* --- NOTE ---
+   This is a minimal pbxproj scaffold. The canonical project should be
+   generated via `xcodebuild` or by opening the workspace in Xcode 16+.
+   All source files live under MixRoomVP/ and are added automatically
+   via the folder-reference build phase.
+   ------------------------------------------------------------ */
+
+/* Begin PBXProject section */
+		ROOT_PROJECT /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = ROOT_BCL;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = ROOT_GROUP;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = PRODUCTS_GROUP;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (APP_TARGET);
+		};
+/* End PBXProject section */
+
+	};
+	rootObject = ROOT_PROJECT;
+}

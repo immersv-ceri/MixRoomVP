@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+ "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  ExportOptions.plist
+  Used by `xcodebuild -exportArchive` to upload to App Store Connect / TestFlight.
+
+  TestFlight plan:
+    - 3 Vision Pro devices registered in your Apple Developer account
+    - Internal testing group (up to 100 testers, no App Review needed)
+    - Both Vision Pro (N301) and Vision Pro 2 (N107) are supported
+-->
+<plist version="1.0">
+<dict>
+    <key>method</key>
+    <string>app-store-connect</string>
+
+    <key>destination</key>
+    <string>export</string>
+
+    <key>signingStyle</key>
+    <string>automatic</string>
+
+    <key>uploadSymbols</key>
+    <true/>
+
+    <key>stripSwiftSymbols</key>
+    <true/>
+
+    <!-- TestFlight will handle distribution to registered devices -->
+    <key>manageAppVersionAndBuildNumber</key>
+    <true/>
+</dict>
+</plist>
